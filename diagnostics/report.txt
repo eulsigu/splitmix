@@ -1,0 +1,62 @@
+inputs: [('mix', [1, 2, 343980])]
+outputs: [('stems', [1, 6, 2, 343980])]
+
+== AM Contra - Heart Peripheral (sr 44100)
+  out drums   energy 0.366 of mix
+  out bass    energy 0.226 of mix
+  out other   energy 0.006 of mix
+  out vocals  energy 0.275 of mix
+  out guitar  energy 0.000 of mix
+  out piano   energy 0.000 of mix
+  ref drums   energy 0.368 of mix
+  ref bass    energy 0.230 of mix
+  ref vocals  energy 0.299 of mix
+  ref other   energy 0.129 of mix
+  SDR drums 7.2  bass 3.2  vocals 11.1  other(+gtr+pno) 0.3
+  sum-of-stems vs mix SDR 23.0
+  [normalized] SDR drums 7.2  bass 3.2  vocals 11.1  other 0.3
+
+== Al James - Schoolboy Facination (sr 44100)
+  out drums   energy 0.102 of mix
+  out bass    energy 0.219 of mix
+  out other   energy 0.002 of mix
+  out vocals  energy 0.399 of mix
+  out guitar  energy 0.087 of mix
+  out piano   energy 0.001 of mix
+  ref drums   energy 0.116 of mix
+  ref bass    energy 0.238 of mix
+  ref vocals  energy 0.435 of mix
+  ref other   energy 0.204 of mix
+  SDR drums 6.5  bass 13.0  vocals 9.4  other(+gtr+pno) 4.8
+  sum-of-stems vs mix SDR 19.6
+  [normalized] SDR drums 6.5  bass 12.9  vocals 9.4  other 4.7
+
+== Angels In Amplifiers - I'm Alright (sr 44100)
+  out drums   energy 0.126 of mix
+  out bass    energy 0.099 of mix
+  out other   energy 0.000 of mix
+  out vocals  energy 0.346 of mix
+  out guitar  energy 0.221 of mix
+  out piano   energy 0.025 of mix
+  ref drums   energy 0.174 of mix
+  ref bass    energy 0.111 of mix
+  ref vocals  energy 0.382 of mix
+  ref other   energy 0.345 of mix
+  SDR drums 6.1  bass 9.4  vocals 11.7  other(+gtr+pno) 6.6
+  sum-of-stems vs mix SDR 17.7
+  [normalized] SDR drums 6.1  bass 9.4  vocals 11.7  other 6.6
+
+== Arise - Run Run Run (sr 44100)
+  out drums   energy 0.142 of mix
+  out bass    energy 0.584 of mix
+  out other   energy 0.013 of mix
+  out vocals  energy 0.115 of mix
+  out guitar  energy 0.045 of mix
+  out piano   energy 0.000 of mix
+  ref drums   energy 0.138 of mix
+  ref bass    energy 0.364 of mix
+  ref vocals  energy 0.126 of mix
+  ref other   energy 0.391 of mix
+  SDR drums 6.9  bass 1.9  vocals 9.6  other(+gtr+pno) 0.9
+  sum-of-stems vs mix SDR 22.0
+  [normalized] SDR drums 6.9  bass 1.9  vocals 9.6  other 0.9
