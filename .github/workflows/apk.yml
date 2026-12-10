@@ -1,0 +1,19 @@
+name: Build APK
+on: [push, workflow_dispatch]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          f=$(git log --diff-filter=AM --name-only --pretty=format: -- '*.gz' '*.tgz' | grep -v '^$' | head -1)
+          echo "Using $f"
+          tar xzf "$f"
+          bash scripts/ci_build.sh
