@@ -1,6 +1,6 @@
-[0;93m2026-12-11 04:36:32.659362312 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-11 05:32:01.916010100 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 Downloading MUSDB 7s Sample Dataset to /home/runner/MUSDB18/MUSDB18-7...
-  0%|          | 0.00/140M [00:00<?, ?B/s] 18%|█▊        | 25.5M/140M [00:00<00:00, 266MB/s] 43%|████▎     | 60.2M/140M [00:00<00:00, 322MB/s] 65%|██████▌   | 91.5M/140M [00:00<00:00, 325MB/s] 89%|████████▉ | 125M/140M [00:00<00:00, 336MB/s] 100%|██████████| 140M/140M [00:00<00:00, 327MB/s]
+  0%|          | 0.00/140M [00:00<?, ?B/s]  7%|▋         | 10.4M/140M [00:00<00:01, 109MB/s] 28%|██▊       | 40.0M/140M [00:00<00:00, 221MB/s] 50%|████▉     | 70.0M/140M [00:00<00:00, 262MB/s] 71%|███████   | 100M/140M [00:00<00:00, 279MB/s]  93%|█████████▎| 130M/140M [00:00<00:00, 282MB/s]100%|██████████| 140M/140M [00:00<00:00, 259MB/s]
 inputs: [('mix', [1, 2, 343980])]
 outputs: [('stems', [1, 6, 2, 343980])]
 
